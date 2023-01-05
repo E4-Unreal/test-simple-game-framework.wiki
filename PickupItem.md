@@ -7,4 +7,5 @@
 - [인벤토리 시스템 구현 중](https://github.com/Eu4ng/simpleFramework/discussions/5#discussion-4725251)
 
 # 클래스 다이어그램
-![ClassDiagram - PickupItem](https://user-images.githubusercontent.com/59055049/210755413-5c51293d-6d5b-46f9-9249-5f70f10ba19d.png)
+![ClassDiagram - PickupItem](https://user-images.githubusercontent.com/59055049/210760290-4e047437-2e4c-4965-bf85-c31b512e62b6.png)
+
