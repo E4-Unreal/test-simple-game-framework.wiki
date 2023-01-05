@@ -1,6 +1,6 @@
 ### 상호작용 시스템
 - InteractionComponent
-- Interactable
+- [Interactable](https://github.com/Eu4ng/simpleFramework/wiki/Interactable)
 
 ### 아이템 구조
 - [PickupItem](https://github.com/Eu4ng/simpleFramework/wiki/PickupItem)
