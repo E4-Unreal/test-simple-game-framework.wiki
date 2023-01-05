@@ -1,7 +1,8 @@
 # 설명
 - 필드에 드랍되는 아이템 액터
 - 아이템 정보 및 컴포넌트 정보는 데이터 에셋 활용
-- 상호작용 시 플레이어가 SphereComponent에 Overlapping되어있으면 플레이어의 InventoryComponent에서 AddItem 호출
+- 상호작용 시 플레이어가 SphereComponent에 Overlapping 되어있으면 AddItemToInteractor 호출
+- 아이템 정보를 확인해서 장비템이면 플레이어의 EquipmentComponent에서 AddItem 호출, 그외에는 InventoryCompoinent에서 AddItem 호출
 
 # 관련 Wiki
 - [InteractionComonent](https://github.com/Eu4ng/simpleFramework/wiki/InteractionComponent)
