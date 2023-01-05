@@ -1,2 +1,1 @@
-SimpleFramework 위키
-> 우측 사이드바 이용해주세요
+SimpleFramework 위키입니다
