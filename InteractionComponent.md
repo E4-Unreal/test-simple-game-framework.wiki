@@ -7,5 +7,7 @@
     - Interact
     - IInteractable::Execute_Interact
 
+# 관련 Wiki
+
 # 클래스 다이어그램
 ![ClassDiagram - InteractionComponent_ClassDiagram](https://user-images.githubusercontent.com/59055049/210757427-afa6ee8d-33b5-4730-b3d8-203741fae6b7.png)
