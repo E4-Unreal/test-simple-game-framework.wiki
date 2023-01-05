@@ -1,11 +1,12 @@
-### Interaction
-- Document
+### 상호작용 시스템
+- InteractionComponent
+- Interactable
 
-### Item
-- Document
+### 아이템 구조
+- PickupItem
 
-### Inventory
-- Document
+### 인벤토리 시스템
+- InventoryComponent
 
-### Equipment
-- Document
+### 장비 시스템
+- EquipmentComponent
