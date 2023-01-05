@@ -1,6 +1,6 @@
 # 설명
 - 상호작용을 담당하는 액터 컴포넌트
-- 플레이어에 부착되어 플레이어 카메라로부터 SphereTraceByChannel을 통해 바라보고 있는 Actor를 탐지
+- 플레이어에 부착되어 플레이어 카메라로부터 SphereTraceByChannel을 통해 바라보고 있는 Actor를 탐지 (DetectActor)
 - 탐지된 Actor에 Interactable 인터페이스가 구현되어 있다면 해당 액터의 상호작용 액션 호출
 
 # 클래스 다이어그램
