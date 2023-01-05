@@ -1,1 +1,1 @@
-SimpleFramework 위키입니다
+SimpleFramework 위키
