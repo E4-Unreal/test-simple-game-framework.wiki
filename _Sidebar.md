@@ -3,7 +3,7 @@
 - Interactable
 
 ### 아이템 구조
-- PickupItem
+- [PickupItem](https://github.com/Eu4ng/simpleFramework/wiki/PickupItem)
 
 ### 인벤토리 시스템
 - InventoryComponent
