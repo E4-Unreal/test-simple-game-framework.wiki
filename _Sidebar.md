@@ -5,7 +5,7 @@
 - [PickupItem](https://github.com/Eu4ng/simpleFramework/wiki/PickupItem)
 
 ### 인벤토리 시스템
-- InventoryComponent
+- [InventoryComponent](https://github.com/Eu4ng/simpleFramework/wiki/InventoryComponent)
 
 ### 장비 시스템
 - EquipmentComponent
