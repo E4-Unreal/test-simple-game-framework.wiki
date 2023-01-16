@@ -8,6 +8,8 @@
     - SwapItems
 
 # 관련 Wiki
+- 아이템 구조
+    - [InventoryItem](https://github.com/Eu4ng/simpleFramework/wiki/InventoryItem)
 
 # 클래스 다이어그램
 ![InventoryComponent_ClassDiagram](https://user-images.githubusercontent.com/59055049/212588489-c520f899-63dd-4bf1-889b-d1dc4002afe8.png)
