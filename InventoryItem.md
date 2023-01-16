@@ -1,5 +1,8 @@
 # 설명
-- 인벤토리 아이템 정의
+- FInventoryItem, UItemDefinition, UPickupInfo 정의
+- FInventoryItem에서 아이템 입력 관리
+    - Add
+    - IsAddable
 
 # 관련 Wiki
 - 인벤토리 시스템
