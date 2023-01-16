@@ -5,7 +5,8 @@
 - 아이템 정보를 확인해서 장비템이면 플레이어의 EquipmentComponent에서 AddItem 호출, 그외에는 InventoryCompoinent에서 AddItem 호출
 
 # 관련 Wiki
-- [InteractionComonent](https://github.com/Eu4ng/simpleFramework/wiki/InteractionComponent)
+- 상호작용 시스템
+    - [InteractionComonent](https://github.com/Eu4ng/simpleFramework/wiki/InteractionComponent)
 
 # 클래스 다이어그램
 ![ClassDiagram - PickupItem](https://user-images.githubusercontent.com/59055049/212592443-26397cef-ab3d-4859-a6dd-1808cebc1cd9.png)
