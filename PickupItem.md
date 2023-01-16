@@ -8,5 +8,6 @@
 - [InteractionComonent](https://github.com/Eu4ng/simpleFramework/wiki/InteractionComponent)
 
 # 클래스 다이어그램
-![ClassDiagram - PickupItem](https://user-images.githubusercontent.com/59055049/210760290-4e047437-2e4c-4965-bf85-c31b512e62b6.png)
+![ClassDiagram - PickupItem](https://user-images.githubusercontent.com/59055049/212592443-26397cef-ab3d-4859-a6dd-1808cebc1cd9.png)
+
 
