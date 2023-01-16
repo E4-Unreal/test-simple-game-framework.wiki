@@ -14,6 +14,6 @@ Last Commit
     - [InventoryComponent](https://github.com/Eu4ng/simpleFramework/wiki/InventoryComponent)
 
 # 클래스 다이어그램
-![ClassDiagram - InventoryItem](https://user-images.githubusercontent.com/59055049/212592697-080d2de1-835f-44c7-b3e8-410fa22f69b2.png)
+![ClassDiagram - InventoryItem](https://user-images.githubusercontent.com/59055049/212596009-63deaee8-838f-4423-afc1-7abf4697b76b.png)
 
 
