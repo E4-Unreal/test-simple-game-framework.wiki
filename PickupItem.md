@@ -7,6 +7,8 @@
 # 관련 Wiki
 - 상호작용 시스템
     - [InteractionComonent](https://github.com/Eu4ng/simpleFramework/wiki/InteractionComponent)
+- 인벤토리 시스템
+    - [InventoryComponent](https://github.com/Eu4ng/simpleFramework/wiki/InventoryComponent)
 
 # 클래스 다이어그램
 ![ClassDiagram - PickupItem](https://user-images.githubusercontent.com/59055049/212592443-26397cef-ab3d-4859-a6dd-1808cebc1cd9.png)
