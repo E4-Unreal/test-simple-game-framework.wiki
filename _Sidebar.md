@@ -2,7 +2,7 @@
 - [InteractionComponent](https://github.com/Eu4ng/simpleFramework/wiki/InteractionComponent)
 
 ### 아이템 구조
-- ItemDefinition
+- [InventoryItem](https://github.com/Eu4ng/simpleFramework/wiki/InventoryItem)
 - [PickupItem](https://github.com/Eu4ng/simpleFramework/wiki/PickupItem)
 
 ### 인벤토리 시스템
