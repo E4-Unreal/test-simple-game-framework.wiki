@@ -1,3 +1,8 @@
+# Wiki Update
+Last Commit
+- 2023.01.16
+- Merge pull request #15 from Eu4ng/feature/inventory
+
 # 설명
 - FInventoryItem, UItemDefinition, UPickupInfo 정의
 - FInventoryItem에서 아이템 입력 관리
