@@ -6,5 +6,6 @@
     - [InventoryComponent](https://github.com/Eu4ng/simpleFramework/wiki/InventoryComponent)
 
 # 클래스 다이어그램
-![ClassDiagram - InventoryItem](https://user-images.githubusercontent.com/59055049/212589615-05ff45b1-e737-4483-98b5-eda660b3145e.png)
+![ClassDiagram - InventoryItem](https://user-images.githubusercontent.com/59055049/212592697-080d2de1-835f-44c7-b3e8-410fa22f69b2.png)
+
 
