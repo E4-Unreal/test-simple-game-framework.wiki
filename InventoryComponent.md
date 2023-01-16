@@ -1,3 +1,8 @@
+# Wiki Update
+Last Commit
+- 2023.01.16
+- Merge pull request #15 from Eu4ng/feature/inventory
+
 # 설명
 - 인벤토리를 담당하는 액터 컴포넌트 
 - 플레이어 캐릭터에 부착되어 플레이어 캐릭터가 보유하거나 습득한 아이템들을 관리
