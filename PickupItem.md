@@ -1,3 +1,8 @@
+# Wiki Update
+Last Commit
+- 2023.01.16
+- Merge pull request #15 from Eu4ng/feature/inventory
+
 # 설명
 - 필드에 드랍되는 아이템 액터
 - 아이템 정보 및 씬 컴포넌트 정보는 데이터 에셋 활용
