@@ -1,3 +1,8 @@
+# Wiki Update
+Last Commit
+- 2023.01.16
+- Merge pull request #15 from Eu4ng/feature/inventory
+
 # 설명
 - 상호작용을 담당하는 액터 컴포넌트
 - 플레이어에 부착되어 플레이어 카메라로부터 SphereTraceByChannel을 통해 바라보고 있는 Actor를 탐지
