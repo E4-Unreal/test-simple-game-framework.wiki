@@ -7,6 +7,8 @@
 
 ### 인벤토리 시스템
 - [InventoryComponent](https://github.com/Eu4ng/simpleFramework/wiki/InventoryComponent)
+- [Dependency](https://github.com/Eu4ng/simpleFramework/wiki/InventoryComponent-Dependency)
+- [API](https://github.com/Eu4ng/simpleFramework/wiki/InventoryComponent-API)
 
 ### 장비 시스템
 - EquipmentComponent
