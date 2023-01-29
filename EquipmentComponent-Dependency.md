@@ -1,4 +1,3 @@
-# Dependency
 ## Source
 - EquipmentSystem
     - EquipmentSlots.h
