@@ -10,5 +10,5 @@
 
 ### 장비 시스템
 - EquipmentComponent
-- [Dependency](https://github.com/Eu4ng/simpleFramework/wiki/EquipmentComponent)
+- [Dependency](https://github.com/Eu4ng/simpleFramework/wiki/EquipmentComponent-Dependency)
 - [API](https://github.com/Eu4ng/simpleFramework/wiki/EquipmentComponent-API)
