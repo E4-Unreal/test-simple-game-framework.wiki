@@ -10,3 +10,4 @@
 
 ### 장비 시스템
 - EquipmentComponent
+- [API](https://github.com/Eu4ng/simpleFramework/wiki/EquipmentComponent-API)
