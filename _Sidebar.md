@@ -9,5 +9,5 @@
 - [InventoryComponent](https://github.com/Eu4ng/simpleFramework/wiki/InventoryComponent)
 
 ### 장비 시스템
-- EquipmentComponent
+- [EquipmentComponent](https://github.com/Eu4ng/simpleFramework/wiki/EquipmentComponent)
 - [API](https://github.com/Eu4ng/simpleFramework/wiki/EquipmentComponent-API)
