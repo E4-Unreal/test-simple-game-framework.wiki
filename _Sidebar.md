@@ -16,5 +16,6 @@
 - 구성
     - [EquipmentComponent](https://github.com/Eu4ng/simpleFramework/wiki/EquipmentComponent)
 - 참고
+    - [사용법](https://github.com/Eu4ng/simpleFramework/wiki/EquipmentComponent-Manual)
     - [Dependency](https://github.com/Eu4ng/simpleFramework/wiki/EquipmentComponent-Dependency)
     - [API](https://github.com/Eu4ng/simpleFramework/wiki/EquipmentComponent-API)
