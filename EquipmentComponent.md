@@ -4,3 +4,4 @@
 - EquipmentState.h
 - Equipment.h
 - EquipmentItem.h
+    - ItemDefinition.h
