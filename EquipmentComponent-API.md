@@ -1,4 +1,3 @@
-# EquipmentComponent API
 ## Equipment
 - AEquipment* GetEquipment(FEquipmentSlot Slot)
 - AEquipment* GetCurrentEquipment()
